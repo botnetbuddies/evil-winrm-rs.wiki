@@ -1,3 +1,11 @@
+## Download a release
+
+Download the Linux or Windows x64 archive and `SHA256SUMS` from the [latest release](https://github.com/botnetbuddies/evil-winrm-rs/releases/latest). Extract the archive and put the executable on your `PATH`. All Cargo features are enabled; no Rust compiler, Ruby or Python runtime is required.
+
+Linux binaries require glibc 2.36+, OpenSSL 3 and MIT Kerberos/GSSAPI runtime libraries. Windows binaries use static OpenSSL and require no separate OpenSSL installation. Each archive includes platform instructions and license notices.
+
+Release builds run on GitHub-hosted runners. Windows executables are cross-compiled on Linux and checked on a Windows runner before publication. New version tags publish archives and checksums automatically.
+
 ## Build from source
 
 Requires Rust 1.98 or newer and a C compiler. The default features use native Kerberos/GSSAPI and OpenSSL libraries.
